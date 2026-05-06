@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Grafika Portfolio</title>
+
+  <!-- GSAP -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+
+  <style>
+    * { margin:0; padding:0; box-sizing:border-box; }
+
+    body {
+      font-family: 'Arial', sans-serif;
+      background: #0f0f0f;
+      color: white;
+      overflow-x: hidden;
+    }
+
+    section {
+      min-height: 100vh;
+      padding: 80px 10%;
+    }
+
+    h1 {
+      font-size: 4rem;
+      margin-bottom: 20px;
+    }
+
+    .hero {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+    }
+
+    .hero h1 {
+      font-size: 5rem;
+      background: linear-gradient(90deg, #00c6ff, #0072ff);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 20px;
+    }
+
+    .image {
+      overflow: hidden;
+      border-radius: 20px;
+      position: relative;
+    }
+
+    .image img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.5s ease;
+    }
+
+    .image:hover img {
+      transform: scale(1.1);
+    }
+
+    .image::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(transparent, rgba(0,0,0,0.6));
+      opacity: 0;
+      transition: 0.5s;
+    }
+
+    .image:hover::after {
+      opacity: 1;
+    }
+
+    .about {
+      max-width: 800px;
+      margin: auto;
+      text-align: center;
+    }
+
+    footer {
+      text-align: center;
+      padding: 40px;
+      opacity: 0.5;
+    }
+  </style>
+</head>
+<body>
+
+  <section class="hero">
+    <h1 class="title">Grafika</h1>
+    <p>Nowoczesne portfolio zdjęć</p>
+  </section>
+
+  <section>
+    <h1>Galeria</h1>
+    <div class="gallery">
+      <div class="image"><img src="static/4.png"></div>
+      <!-- <div class="image"><img src="https://picsum.photos/500/600?2"></div> -->
+       <div class="image"><img src="static/5.png"></div>
+       <div class="image"><img src="static/6.png"></div>
+       <div class="image"><img src="static/7.png"></div>
+       <div class="image"><img src="static/8.png"></div>
+       <div class="image"><img src="static/9.png"></div>
+    </div>
+  </section>
+
+  <section>
+    <h1>Fasion</h1>
+    <div class="gallery">
+       <div class="image"><img src="static/10.png"></div>
+       <div class="image"><img src="static/11.png"></div>
+       <div class="image"><img src="static/12.png"></div>
+       <div class="image"><img src="static/13.png"></div>
+       <div class="image"><img src="static/14.png"></div>
+       <div class="image"><img src="static/16.jpeg"></div>
+    </div>
+  </section>
+
+  <section>
+    <h1>Portret</h1>
+    <div class="gallery">
+       <div class="image"><img src="static/17.jpeg"></div>
+       <div class="image"><img src="static/18.jpeg"></div>
+       <div class="image"><img src="static/19.jpeg"></div>
+       <div class="image"><img src="static/20.jpeg"></div>
+       <div class="image"><img src="static/21.jpeg"></div>
+       <div class="image"><img src="static/22.jpeg"></div>
+    </div>
+  </section>
+
+  <section class="about">
+    <h1>O mnie</h1>
+    <p>Jestem grafikiem specjalizującym się w nowoczesnych projektach wizualnych.</p>
+  </section>
+
+  <footer>
+    © 2026 Grafika Portfolio
+  </footer>
+
+  <script>
+    gsap.registerPlugin(ScrollTrigger);
+
+    // Hero animation
+    gsap.from('.title', {
+      y: 100,
+      opacity: 0,
+      duration: 1.5,
+      ease: 'power4.out'
+    });
+
+    // Fade in sections
+    gsap.utils.toArray('section').forEach(section => {
+      gsap.from(section, {
+        scrollTrigger: {
+          trigger: section,
+          start: 'top 80%'
+        },
+        opacity: 0,
+        y: 100,
+        duration: 1
+      });
+    });
+
+    // Gallery stagger animation
+    gsap.from('.image', {
+      scrollTrigger: {
+        trigger: '.gallery',
+        start: 'top 80%'
+      },
+      opacity: 0,
+      y: 100,
+      stagger: 0.2,
+      duration: 1
+    });
+
+    // Parallax effect
+    gsap.to('.hero', {
+      scrollTrigger: {
+        trigger: '.hero',
+        start: 'top top',
+        scrub: true
+      },
+      y: 200
+    });
+
+  </script>
+
+</body>
+</html>

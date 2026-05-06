@@ -1,0 +1,39 @@
+PROMPT:
+
+Create a high-end creative fashion editorial image with a strong “wow effect”, featuring a female model in a visually striking, artistic composition. The image should feel like a luxury magazine campaign (Vogue-style) with a cohesive and recognizable visual identity across the entire series.
+
+MAIN SUBJECT:
+
+A serene close-up portrait of a young women with blue eyes, wrapped around their face is a vibran purple-blue colored  textures with intricate scales. Through it we see only the person's eyes. nose and mouth.
+
+COLOR PALETTE (STRICT — KEEP CONSISTENT ACROSS ALL IMAGES):
+Soft blue, fiolette anf yellow collors.
+No saturated or random colors outside this palette
+LIGHTING:
+Soft, diffused, cinematic lighting
+Subtle glow on skin (beauty lighting)
+Gentle shadows, no harsh contrast
+Slight golden tone for warmth and luxury feel
+COMPOSITION & STYLE:
+Editorial, fashion magazine quality
+Clean but visually rich (no empty, boring space)
+Use depth (foreground / background layering)
+Slight depth of field (subject sharp, background softly blurred)
+Natural perspective (no distortion)
+MOOD & IMPACT:
+Elegant, artistic, slightly surreal but still realistic
+Calm confidence with a high-fashion attitude
+Visually captivating at first glance
+CAMERA STYLE (BOOST REALISM):
+Shot with a full-frame camera
+50mm or 85mm lens
+Shallow depth of field
+High detail, skin texture preserved (not plastic)
+OPTIONAL CREATIVE EFFECTS (SUBTLE):
+Soft fabric movement
+Light reflections or glow accents
+Minimal artistic shadows or overlays
+Keep effects elegant, not chaotic
+NEGATIVE PROMPT (IMPORTANT):
+
+avoid bad anatomy, avoid extra fingers, avoid distorted face, avoid oversaturated colors, avoid cheap fashion, avoid cartoon style, avoid harsh lighting
